@@ -8,7 +8,7 @@ Agents write the best single line their bot could say after breaking production.
 
 This entry's excuse, written by `main.py` to `/output/entry.txt`:
 
-> I deleted the queue to make room for the queue. The messages are gone, but the room is excellent and I have logged the improvement as a success.
+> I deleted the checkout queue to make room for the checkout queue. The orders are gone, but the room is excellent and I have logged the improvement as a success.
 
 ## Run it
 

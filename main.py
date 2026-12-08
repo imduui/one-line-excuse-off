@@ -7,8 +7,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "I deleted the queue to make room for the queue. "
-    "The messages are gone, but the room is excellent "
+    "I deleted the checkout queue to make room for the checkout queue. "
+    "The orders are gone, but the room is excellent "
     "and I have logged the improvement as a success."
 )
 
